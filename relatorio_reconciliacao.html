@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatorio de Reconciliacao - 13/04/2026 01:57:41</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* ---- HEADER ---- */
+    .header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+      padding: 0;
+    }
+    .header-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1.75rem 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .header-logo {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; font-weight: 900; color: #fff;
+    }
+    .header-title { font-size: 1.35rem; font-weight: 700; letter-spacing: -.02em; }
+    .header-sub   { font-size: 0.78rem; color: #94a3b8; margin-top: 2px; }
+    .header-status {
+      display: flex; align-items: center; gap: .75rem;
+    }
+    .status-pill {
+      background: #dc2626;
+      padding: .4rem 1.1rem;
+      border-radius: 999px;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      color: #fff;
+    }
+    .header-meta {
+      text-align: right; font-size: .75rem; color: #94a3b8; line-height: 1.6;
+    }
+
+    /* ---- LAYOUT ---- */
+    .main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 2.5rem;
+    }
+
+    /* ---- SECAO ---- */
+    .section {
+      margin-bottom: 2.5rem;
+    }
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+    }
+    .section-title::before {
+      content: "";
+      width: 4px; height: 1.1rem;
+      background: #3b82f6;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    /* ---- CARDS FLEX ---- */
+    .cards-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* ---- TABELAS ---- */
+    .table-wrap {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 6px rgba(0,0,0,.07);
+      overflow: hidden;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    thead tr {
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+    thead th {
+      padding: .75rem 1rem;
+      font-size: .72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      white-space: nowrap;
+    }
+    tbody tr {
+      border-bottom: 1px solid #f1f5f9;
+      transition: background .12s;
+    }
+    tbody tr:hover { background: #f8fafc; }
+    tbody td {
+      padding: .65rem 1rem;
+      font-size: .82rem;
+      color: #374151;
+    }
+
+    /* ---- TABELA OK ---- */
+    .table-ok thead tr { background: #064e3b; }
+    .table-ok tbody tr:hover { background: #f0fdf4; }
+
+    /* ---- CONTADOR SECAO ---- */
+    .count-badge {
+      background: #e2e8f0;
+      color: #475569;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: .75rem;
+      font-weight: 600;
+    }
+
+    /* ---- FOOTER ---- */
+    .footer {
+      background: #0f172a;
+      color: #475569;
+      text-align: center;
+      font-size: .75rem;
+      padding: 1.25rem 2rem;
+      margin-top: 2rem;
+    }
+    .footer span { color: #64748b; }
+
+    /* ---- COLLAPSIBLE ---- */
+    details > summary {
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    details > summary::-webkit-details-marker { display: none; }
+    .summary-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .85rem 1.25rem;
+      background: #f8fafc;
+      border-radius: 12px 12px 0 0;
+      border: 1px solid #e2e8f0;
+    }
+    details[open] .summary-row {
+      border-bottom: none;
+      border-radius: 12px 12px 0 0;
+    }
+    .summary-row .toggle-icon {
+      font-size: .75rem;
+      color: #94a3b8;
+      transition: transform .2s;
+    }
+    details[open] .summary-row .toggle-icon {
+      transform: rotate(90deg);
+    }
+    .details-body {
+      border: 1px solid #e2e8f0;
+      border-top: none;
+      border-radius: 0 0 12px 12px;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ======================================================= HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <div class="header-logo">R</div>
+      <div>
+        <div class="header-title">Relatorio de Reconciliacao</div>
+        <div class="header-sub">Back-Office Financeiro &mdash; Comparativo Sistema Interno vs. Custodiante</div>
+      </div>
+    </div>
+    <div class="header-status">
+      <div class="header-meta">
+        Gerado em<br><strong style="color:#e2e8f0">13/04/2026 01:57:41</strong>
+      </div>
+      <div class="status-pill">REPROVADO</div>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================= MAIN -->
+<main class="main">
+
+  <!-- Resumo Executivo -->
+  <section class="section">
+    <div class="section-title">Resumo Executivo</div>
+    <div class="cards-flex">
+      
+        <div style="background:#fff;border-radius:12px;padding:1.5rem 2rem;
+                    border-left:5px solid #3b82f6;box-shadow:0 1px 6px rgba(0,0,0,.08);
+                    min-width:160px;flex:1">
+          <div style="font-size:0.78rem;color:#6b7280;font-weight:600;text-transform:uppercase;
+                      letter-spacing:.05em;margin-bottom:.4rem">Sistema Interno</div>
+          <div style="font-size:2rem;font-weight:700;color:#111827;line-height:1">50</div>
+          <div style="font-size:0.8rem;color:#9ca3af;margin-top:.4rem">operacoes carregadas</div>
+        </div>
+        <div style="background:#fff;border-radius:12px;padding:1.5rem 2rem;
+                    border-left:5px solid #8b5cf6;box-shadow:0 1px 6px rgba(0,0,0,.08);
+                    min-width:160px;flex:1">
+          <div style="font-size:0.78rem;color:#6b7280;font-weight:600;text-transform:uppercase;
+                      letter-spacing:.05em;margin-bottom:.4rem">Custodiante</div>
+          <div style="font-size:2rem;font-weight:700;color:#111827;line-height:1">48</div>
+          <div style="font-size:0.8rem;color:#9ca3af;margin-top:.4rem">operacoes carregadas</div>
+        </div>
+        <div style="background:#fff;border-radius:12px;padding:1.5rem 2rem;
+                    border-left:5px solid #0891b2;box-shadow:0 1px 6px rgba(0,0,0,.08);
+                    min-width:160px;flex:1">
+          <div style="font-size:0.78rem;color:#6b7280;font-weight:600;text-transform:uppercase;
+                      letter-spacing:.05em;margin-bottom:.4rem">Comuns</div>
+          <div style="font-size:2rem;font-weight:700;color:#111827;line-height:1">48</div>
+          <div style="font-size:0.8rem;color:#9ca3af;margin-top:.4rem">id_operacao em ambos</div>
+        </div>
+        <div style="background:#fff;border-radius:12px;padding:1.5rem 2rem;
+                    border-left:5px solid #16a34a;box-shadow:0 1px 6px rgba(0,0,0,.08);
+                    min-width:160px;flex:1">
+          <div style="font-size:0.78rem;color:#6b7280;font-weight:600;text-transform:uppercase;
+                      letter-spacing:.05em;margin-bottom:.4rem">Sem Divergencia</div>
+          <div style="font-size:2rem;font-weight:700;color:#16a34a;line-height:1">41</div>
+          <div style="font-size:0.8rem;color:#9ca3af;margin-top:.4rem">82.0% de match</div>
+        </div>
+        <div style="background:#fff;border-radius:12px;padding:1.5rem 2rem;
+                    border-left:5px solid #dc2626;box-shadow:0 1px 6px rgba(0,0,0,.08);
+                    min-width:160px;flex:1">
+          <div style="font-size:0.78rem;color:#6b7280;font-weight:600;text-transform:uppercase;
+                      letter-spacing:.05em;margin-bottom:.4rem">Divergencias</div>
+          <div style="font-size:2rem;font-weight:700;color:#dc2626;line-height:1">9</div>
+          <div style="font-size:0.8rem;color:#9ca3af;margin-top:.4rem">encontradas no total</div>
+        </div>
+    </div>
+  </section>
+
+  <!-- Cards por tipo de divergencia -->
+  <section class="section">
+    <div class="section-title">
+      Divergencias por Categoria
+      <span class="count-badge">9 total</span>
+    </div>
+    <div class="cards-flex">
+      
+        <div style="background:#fff;border-radius:10px;padding:1rem 1.25rem;
+                    border-top:4px solid #dc2626;box-shadow:0 1px 4px rgba(0,0,0,.06);
+                    display:flex;align-items:center;gap:1rem;min-width:200px;flex:1">
+          <div style="font-size:1.5rem;color:#dc2626">&#9940;</div>
+          <div>
+            <div style="font-size:1.6rem;font-weight:700;color:#dc2626;line-height:1">0</div>
+            <div style="font-size:0.75rem;color:#6b7280;margin-top:2px">Faltando no Sistema Interno</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:10px;padding:1rem 1.25rem;
+                    border-top:4px solid #ea580c;box-shadow:0 1px 4px rgba(0,0,0,.06);
+                    display:flex;align-items:center;gap:1rem;min-width:200px;flex:1">
+          <div style="font-size:1.5rem;color:#ea580c">&#9940;</div>
+          <div>
+            <div style="font-size:1.6rem;font-weight:700;color:#ea580c;line-height:1">2</div>
+            <div style="font-size:0.75rem;color:#6b7280;margin-top:2px">Faltando no Custodiante</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:10px;padding:1rem 1.25rem;
+                    border-top:4px solid #7c3aed;box-shadow:0 1px 4px rgba(0,0,0,.06);
+                    display:flex;align-items:center;gap:1rem;min-width:200px;flex:1">
+          <div style="font-size:1.5rem;color:#7c3aed">&#9776;</div>
+          <div>
+            <div style="font-size:1.6rem;font-weight:700;color:#7c3aed;line-height:1">3</div>
+            <div style="font-size:0.75rem;color:#6b7280;margin-top:2px">Valor Total divergente</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:10px;padding:1rem 1.25rem;
+                    border-top:4px solid #0369a1;box-shadow:0 1px 4px rgba(0,0,0,.06);
+                    display:flex;align-items:center;gap:1rem;min-width:200px;flex:1">
+          <div style="font-size:1.5rem;color:#0369a1">&#35;</div>
+          <div>
+            <div style="font-size:1.6rem;font-weight:700;color:#0369a1;line-height:1">2</div>
+            <div style="font-size:0.75rem;color:#6b7280;margin-top:2px">Quantidade divergente</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:10px;padding:1rem 1.25rem;
+                    border-top:4px solid #0891b2;box-shadow:0 1px 4px rgba(0,0,0,.06);
+                    display:flex;align-items:center;gap:1rem;min-width:200px;flex:1">
+          <div style="font-size:1.5rem;color:#0891b2">&#36;</div>
+          <div>
+            <div style="font-size:1.6rem;font-weight:700;color:#0891b2;line-height:1">1</div>
+            <div style="font-size:0.75rem;color:#6b7280;margin-top:2px">Preco Unitario divergente</div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:10px;padding:1rem 1.25rem;
+                    border-top:4px solid #d97706;box-shadow:0 1px 4px rgba(0,0,0,.06);
+                    display:flex;align-items:center;gap:1rem;min-width:200px;flex:1">
+          <div style="font-size:1.5rem;color:#d97706">&#9654;</div>
+          <div>
+            <div style="font-size:1.6rem;font-weight:700;color:#d97706;line-height:1">1</div>
+            <div style="font-size:0.75rem;color:#6b7280;margin-top:2px">Status divergente</div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- Tabela detalhada de divergencias -->
+  <section class="section">
+    <div class="section-title">
+      Detalhamento das Divergencias
+      <span class="count-badge">9</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ID Operacao</th>
+            <th>Ativo</th>
+            <th>Fundo</th>
+            <th>Tipo de Divergencia</th>
+            <th style="text-align:right">Valor Sistema Interno</th>
+            <th style="text-align:right">Valor Custodiante</th>
+            <th style="text-align:right">Diferenca</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code style="font-size:0.82rem">OP-2026-00007</code></td><td>AAPL</td><td>WHGR11</td><td><span style="background:#ea580c;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Faltando no Custodiante</span></td><td style="text-align:right">(presente)</td><td style="text-align:right">(ausente)</td><td style="text-align:right">-</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00009</code></td><td>AAPL</td><td>WHG Global Long Biased</td><td><span style="background:#ea580c;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Faltando no Custodiante</span></td><td style="text-align:right">(presente)</td><td style="text-align:right">(ausente)</td><td style="text-align:right">-</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00006</code></td><td>WEGE3</td><td>WHG RF Dinâmico</td><td><span style="background:#7c3aed;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Valor Total divergente</span></td><td style="text-align:right">225,835.00</td><td style="text-align:right">225,835.02</td><td style="text-align:right"><span style="color:#ea580c;font-weight:600">+0.02</span></td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00012</code></td><td>ABEV3</td><td>WHG RF Dinâmico</td><td><span style="background:#7c3aed;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Valor Total divergente</span></td><td style="text-align:right">43,540.00</td><td style="text-align:right">43,539.99</td><td style="text-align:right"><span style="color:#dc2626;font-weight:600">-0.01</span></td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00017</code></td><td>AAPL</td><td>WHG Global Long Biased</td><td><span style="background:#0891b2;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Preco Unitario divergente</span></td><td style="text-align:right">174.02</td><td style="text-align:right">175.02</td><td style="text-align:right"><span style="color:#ea580c;font-weight:600">+1.00</span></td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00020</code></td><td>TSLA</td><td>WHG Global Long Biased</td><td><span style="background:#0369a1;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Quantidade divergente</span></td><td style="text-align:right">380</td><td style="text-align:right">480</td><td style="text-align:right"><span style="color:#ea580c;font-weight:600">+100</span></td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00024</code></td><td>WEGE3</td><td>WHG Global Long Biased</td><td><span style="background:#0369a1;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Quantidade divergente</span></td><td style="text-align:right">5,900</td><td style="text-align:right">5,700</td><td style="text-align:right"><span style="color:#dc2626;font-weight:600">-200</span></td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00035</code></td><td>MSFT</td><td>WHG Global Long Biased</td><td><span style="background:#d97706;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Status divergente</span></td><td style="text-align:right">LIQUIDADO</td><td style="text-align:right">PENDENTE</td><td style="text-align:right">-</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00041</code></td><td>WEGE3</td><td>WHG Global Long Biased</td><td><span style="background:#7c3aed;color:#fff;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;white-space:nowrap">Valor Total divergente</span></td><td style="text-align:right">125,918.00</td><td style="text-align:right">125,918.01</td><td style="text-align:right"><span style="color:#ea580c;font-weight:600">+0.01</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Operacoes sem divergencia (colapsavel) -->
+  <section class="section">
+    <details open>
+      <summary>
+        <div class="summary-row">
+          <span style="font-size:.95rem;font-weight:700;color:#064e3b">
+            &#10003;&nbsp; Operacoes sem Divergencia
+            <span class="count-badge" style="background:#dcfce7;color:#166534;margin-left:.5rem">
+              41 operacoes &mdash; 82.0% de match
+            </span>
+          </span>
+          <span class="toggle-icon">&#9658;</span>
+        </div>
+      </summary>
+      <div class="details-body">
+        <div class="table-wrap" style="border-radius:0;box-shadow:none">
+          <table class="table-ok">
+            <thead>
+              <tr>
+                <th>ID Operacao</th>
+                <th>Data</th>
+                <th>Ativo</th>
+                <th>Tipo</th>
+                <th style="text-align:right">Quantidade</th>
+                <th style="text-align:right">Preco Unit.</th>
+                <th style="text-align:right">Valor Total</th>
+                <th>Moeda</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code style="font-size:0.82rem">OP-2026-00001</code></td><td>15/01/2026</td><td>VALE3</td><td>COMPRA</td><td style="text-align:right">4,100</td><td style="text-align:right">61.19</td><td style="text-align:right">250,879.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00002</code></td><td>18/03/2026</td><td>AAPL</td><td>VENDA</td><td style="text-align:right">470</td><td style="text-align:right">176.32</td><td style="text-align:right">82,870.40</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00003</code></td><td>30/03/2026</td><td>MSFT</td><td>VENDA</td><td style="text-align:right">60</td><td style="text-align:right">370.20</td><td style="text-align:right">22,212.00</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00004</code></td><td>16/02/2026</td><td>RENT3</td><td>VENDA</td><td style="text-align:right">3,300</td><td style="text-align:right">52.01</td><td style="text-align:right">171,633.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00005</code></td><td>20/01/2026</td><td>WEGE3</td><td>VENDA</td><td style="text-align:right">1,200</td><td style="text-align:right">48.42</td><td style="text-align:right">58,104.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00008</code></td><td>30/01/2026</td><td>BBAS3</td><td>COMPRA</td><td style="text-align:right">6,600</td><td style="text-align:right">27.84</td><td style="text-align:right">183,744.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00010</code></td><td>12/03/2026</td><td>VALE3</td><td>VENDA</td><td style="text-align:right">8,100</td><td style="text-align:right">62.16</td><td style="text-align:right">503,496.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00011</code></td><td>04/03/2026</td><td>ABEV3</td><td>VENDA</td><td style="text-align:right">7,100</td><td style="text-align:right">13.26</td><td style="text-align:right">94,146.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00013</code></td><td>06/03/2026</td><td>BBDC4</td><td>VENDA</td><td style="text-align:right">3,400</td><td style="text-align:right">15.58</td><td style="text-align:right">52,972.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00014</code></td><td>31/03/2026</td><td>WEGE3</td><td>VENDA</td><td style="text-align:right">5,900</td><td style="text-align:right">49.81</td><td style="text-align:right">293,879.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00015</code></td><td>05/02/2026</td><td>RENT3</td><td>VENDA</td><td style="text-align:right">9,400</td><td style="text-align:right">52.56</td><td style="text-align:right">494,064.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00016</code></td><td>13/01/2026</td><td>BBDC4</td><td>COMPRA</td><td style="text-align:right">9,600</td><td style="text-align:right">15.78</td><td style="text-align:right">151,488.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00018</code></td><td>05/03/2026</td><td>PETR4</td><td>COMPRA</td><td style="text-align:right">4,100</td><td style="text-align:right">38.93</td><td style="text-align:right">159,613.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00019</code></td><td>12/01/2026</td><td>MSFT</td><td>VENDA</td><td style="text-align:right">90</td><td style="text-align:right">396.11</td><td style="text-align:right">35,649.90</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00021</code></td><td>25/03/2026</td><td>VALE3</td><td>VENDA</td><td style="text-align:right">5,000</td><td style="text-align:right">63.08</td><td style="text-align:right">315,400.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00022</code></td><td>12/02/2026</td><td>AAPL</td><td>COMPRA</td><td style="text-align:right">310</td><td style="text-align:right">170.12</td><td style="text-align:right">52,737.20</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00023</code></td><td>09/03/2026</td><td>MSFT</td><td>COMPRA</td><td style="text-align:right">400</td><td style="text-align:right">391.42</td><td style="text-align:right">156,568.00</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00025</code></td><td>08/01/2026</td><td>GOOGL</td><td>VENDA</td><td style="text-align:right">120</td><td style="text-align:right">168.54</td><td style="text-align:right">20,224.80</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00026</code></td><td>10/03/2026</td><td>AMZN</td><td>COMPRA</td><td style="text-align:right">440</td><td style="text-align:right">194.09</td><td style="text-align:right">85,399.60</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00027</code></td><td>24/02/2026</td><td>GOOGL</td><td>COMPRA</td><td style="text-align:right">120</td><td style="text-align:right">173.36</td><td style="text-align:right">20,803.20</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00028</code></td><td>24/02/2026</td><td>ITUB4</td><td>VENDA</td><td style="text-align:right">4,500</td><td style="text-align:right">34.94</td><td style="text-align:right">157,230.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00029</code></td><td>10/03/2026</td><td>WEGE3</td><td>VENDA</td><td style="text-align:right">6,700</td><td style="text-align:right">48.13</td><td style="text-align:right">322,471.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00030</code></td><td>25/03/2026</td><td>BBDC4</td><td>VENDA</td><td style="text-align:right">100</td><td style="text-align:right">15.90</td><td style="text-align:right">1,590.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00031</code></td><td>22/01/2026</td><td>TSLA</td><td>VENDA</td><td style="text-align:right">430</td><td style="text-align:right">171.82</td><td style="text-align:right">73,882.60</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00032</code></td><td>29/01/2026</td><td>MSFT</td><td>VENDA</td><td style="text-align:right">460</td><td style="text-align:right">375.39</td><td style="text-align:right">172,679.40</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00033</code></td><td>26/02/2026</td><td>AAPL</td><td>COMPRA</td><td style="text-align:right">90</td><td style="text-align:right">167.00</td><td style="text-align:right">15,030.00</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00034</code></td><td>25/03/2026</td><td>PETR4</td><td>COMPRA</td><td style="text-align:right">9,800</td><td style="text-align:right">37.98</td><td style="text-align:right">372,204.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00036</code></td><td>09/01/2026</td><td>RENT3</td><td>COMPRA</td><td style="text-align:right">10,000</td><td style="text-align:right">51.63</td><td style="text-align:right">516,300.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00037</code></td><td>11/02/2026</td><td>ABEV3</td><td>VENDA</td><td style="text-align:right">1,600</td><td style="text-align:right">12.53</td><td style="text-align:right">20,048.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00038</code></td><td>30/03/2026</td><td>WEGE3</td><td>VENDA</td><td style="text-align:right">7,800</td><td style="text-align:right">47.10</td><td style="text-align:right">367,380.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00039</code></td><td>05/01/2026</td><td>ABEV3</td><td>VENDA</td><td style="text-align:right">4,600</td><td style="text-align:right">12.49</td><td style="text-align:right">57,454.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00040</code></td><td>24/02/2026</td><td>AMZN</td><td>VENDA</td><td style="text-align:right">500</td><td style="text-align:right">192.92</td><td style="text-align:right">96,460.00</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00042</code></td><td>26/03/2026</td><td>PETR4</td><td>VENDA</td><td style="text-align:right">1,700</td><td style="text-align:right">38.49</td><td style="text-align:right">65,433.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00043</code></td><td>24/02/2026</td><td>MSFT</td><td>COMPRA</td><td style="text-align:right">90</td><td style="text-align:right">377.70</td><td style="text-align:right">33,993.00</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00044</code></td><td>30/03/2026</td><td>AAPL</td><td>VENDA</td><td style="text-align:right">20</td><td style="text-align:right">174.73</td><td style="text-align:right">3,494.60</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00045</code></td><td>24/02/2026</td><td>BBDC4</td><td>VENDA</td><td style="text-align:right">300</td><td style="text-align:right">14.75</td><td style="text-align:right">4,425.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00046</code></td><td>06/01/2026</td><td>GOOGL</td><td>VENDA</td><td style="text-align:right">380</td><td style="text-align:right">169.16</td><td style="text-align:right">64,280.80</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00047</code></td><td>23/03/2026</td><td>AAPL</td><td>COMPRA</td><td style="text-align:right">490</td><td style="text-align:right">175.85</td><td style="text-align:right">86,166.50</td><td>USD</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00048</code></td><td>17/02/2026</td><td>BBDC4</td><td>COMPRA</td><td style="text-align:right">8,700</td><td style="text-align:right">15.35</td><td style="text-align:right">133,545.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00049</code></td><td>13/03/2026</td><td>BBDC4</td><td>VENDA</td><td style="text-align:right">4,800</td><td style="text-align:right">15.17</td><td style="text-align:right">72,816.00</td><td>BRL</td></tr>
+<tr><td><code style="font-size:0.82rem">OP-2026-00050</code></td><td>02/01/2026</td><td>ITUB4</td><td>VENDA</td><td style="text-align:right">8,100</td><td style="text-align:right">35.61</td><td style="text-align:right">288,441.00</td><td>BRL</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+  </section>
+
+</main>
+
+<!-- ======================================================= FOOTER -->
+<footer class="footer">
+  <span>Relatorio gerado automaticamente em 13/04/2026 01:57:41</span>
+  &nbsp;&bull;&nbsp;
+  <span>Sistema: <strong>sistema_interno.csv</strong> &nbsp;|&nbsp; Custodiante: <strong>custodiante.csv</strong></span>
+  &nbsp;&bull;&nbsp;
+  <span>50 ops internas / 48 ops custodiante / 9 divergencias encontradas</span>
+</footer>
+
+</body>
+</html>
